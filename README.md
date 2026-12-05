@@ -25,14 +25,28 @@
 
 ---
 
-## Live Demo Video
+## Studio Preview & Live Demo
 
 Watch a complete Android app built visually on a phone, QR-synced to Android Studio in under 3 minutes, approved, and launched on-device:
 
-[![Built a Full Android App on My Phone & QR-Synced to Android Studio in 2 Min!](https://img.youtube.com/vi/W_3NWFafqkc/hqdefault.jpg)](https://youtube.com/shorts/W_3NWFafqkc?feature=share)
+<table>
+  <tr>
+    <th width="50%">🖥️ Studio Preview (Desktop & Blueprints)</th>
+    <th width="50%">📱 2-Min Live Demo (Phone → Android Studio)</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="./assets/studio-desktop-preview.png" alt="TechsOneAI Studio Desktop — Live Sync & Blueprints" width="100%" />
+    </td>
+    <td align="center">
+      <a href="https://youtube.com/shorts/W_3NWFafqkc?feature=share">
+        <img src="https://img.youtube.com/vi/W_3NWFafqkc/hqdefault.jpg" alt="Built a Full Android App on My Phone & QR-Synced to Android Studio in 2 Min!" width="100%" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 **[Watch on YouTube (Shorts)](https://youtube.com/shorts/W_3NWFafqkc?feature=share)** · **[Standard Player Link](https://www.youtube.com/watch?v=W_3NWFafqkc)**
-
 **Demo Walkthrough:**
 - **00:00** — Designing `LoginScreen` with drag-and-drop fields, login button, and live property customization.
 - **00:26** — Switching to `HomeScreen` and styling the `TopBar` and `BottomBar` in **Chrome Studio** (Modern style).
